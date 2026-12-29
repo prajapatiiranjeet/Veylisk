@@ -1,0 +1,3 @@
+BasedOnStyle: Microsoft
+ColumnLimit: 108
+IndentWidth: 4
